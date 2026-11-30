@@ -1,0 +1,35 @@
+1. Aplikasi pelayanan poliklinik
+• trustmedis -> pelayanan paket pemeriksaan, rawat jalan, penunjang medis
+• ⁠transmedic -> terintegrasi dgn RME Kemenkes -> hanya untuk pelayanan rawat jalan : poli umum , poli gigi
+• ⁠Payment -> sistem pembuatan billing segala pembayaran yg ada di klinik (cashless) -> bisa transfer by mobile banking, sms banking dari segala bank.
+• ⁠Sistem informasi manajemen poliklinik -> sudah digunakan oleh farmasi -> aplikasi yg dibuat oleh tim IT poltekpel -> masih dalam progres transisi dan pengembangan -> belum lauching
+• ⁠Segala laporan bisa ditarik dan di fillter data dari setiap aplikasi tsb
+• ⁠Aplikasi antrean (aku lupa namae) : untuk pengambilan dan pemanggilan no antrian semua pelayanan di klinik
+
+2.Tim & struktur
+- Kepala unit merangkap dokter umum
+- ⁠dokter gigi 2
+- ⁠dokter umum 4 (termasuk kepala unit)
+- ⁠admisi 2
+- ⁠ahli gizi 1 (merangkap admisi)
+- ⁠farmasi 2
+- ⁠radiologi 1
+- ⁠analis 1
+- ⁠D3 perawat 6
+- ⁠S1 profesi perawat 3
+- ⁠D3 perawat gigi 1
+
+3.Kendala
+- Trustmedis : belum terintegrasi dgn RME Kemenkes , karena beli putus jadi tdk ada maintanance. Kalo upgrade butuh biaya lagi sempat mengajukan tapi tdk di acc.
+- ⁠Transmedic : aplikasi dari pusdatin yg digunakan oleh semua upt perhubungan tadi item didalamnya kurang lengkap, sudah sempat komplain agar menyesuaikan dgn kebutuhan kami tapi tdk bisa karna yg pegang kendali dari pusat dan terkendala anggaran juga.
+- ⁠Payment : apabila dari sistem bank BTN trouble apabila pembayaran udah terbayarkan oleh pasien pada sistem tidak update lunas jadi terkan belum lunas dan masa berlaku pembayaran expired
+- ⁠Aplikasi antrean : jika tidak konek dgn wifi atau wifi eror tidak bisa digunakan , apabila seperti nge bug jadi auto eror.
+
+4.Ketergantungan & update sistem
+- Transmedis & transmedic : apabila eror maka kita tetepa melayani pasien tanpa didaftarkan by sistem jadi dilayani tanpa mendapatkan no RM karna terbitnya by sistem.
+- ⁠Payment : diterima tunai sementara tetap dicetakkan kwitansi dibuatkan secara manual dan terstempel basah
+- ⁠aplikasi antrian : pakai no antrian manual
+- ⁠semua kendala pada aplikasi yg digunakan dihandle oleh tim IT poltekpel
+
+5.Aturan data pasien
+- kerahasiaan data pasien sangat terjaga di rekam medis. Hanya yg berkepentingan dapat akses atas data tsb dan semua dijalankan sesuai SOP
